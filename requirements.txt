@@ -1,0 +1,18 @@
+# Olist Seller KPI Analysis
+# Description: Required packages to run the SQL + Python Jupyter analysis
+
+# Data manipulation & visualisation
+pandas>=2.0.0
+numpy>=1.26.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+# Database & environment
+SQLAlchemy>=2.0.0
+psycopg2-binary>=2.9.9
+python-dotenv>=1.0.0
+ipython-sql>=0.5.0
+prettytable>=3.9.0
+
+# Jupyter
+jupyter>=1.0.0
