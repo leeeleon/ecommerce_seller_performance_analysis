@@ -13,13 +13,18 @@ Through SQL-based KPI modeling, Python correlation analysis, and data visualisat
 
 ---
 
-## 📘 Project Objectives
+## 📘 Project Overview
 
-1. Evaluate marketplace seller performance using monthly and overall KPIs.
-2. Identify the most frequently missed KPIs preventing sellers from reaching top-tier status. 
-3. Quantify the relationship between delivery metrics and customer satisfaction (review scores).
-4. Investigate how product attributes and timing factors influence reviews.
-5. Recommend operational actions to improve seller consistency and customer experience.
+All core analysis, visualisations, and insights are contained in the Jupyter Notebook:
+
+📓 **[`marketplace_seller_performance_analysis.ipynb`](marketplace_seller_performance_analysis.ipynb)**
+
+The notebook includes:
+- Project introduction and business objectives  
+- SQL-based data exploration  
+- Hypothesis testing on multiple metrics
+- Correlation heatmaps and scatterplots  
+- Business insights and recommendations
    
 ---
 
@@ -53,3 +58,4 @@ ecommerce_seller_performance_analysis/
 ├── outputs/
 └── docs/
   └── ERD.png # entity relationship diagram
+
